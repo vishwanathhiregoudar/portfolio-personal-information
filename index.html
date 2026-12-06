@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vishwanath T H | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#07111f;
+color:#fff;
+}
+
+:root{
+--primary:#4f7cff;
+--secondary:#8b5cf6;
+--card:#101d31;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(7,17,31,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+background:linear-gradient(90deg,#4f7cff,#8b5cf6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:500;
+transition:.3s;
+}
+
+nav ul li a:hover{
+color:#4f7cff;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:120px 8%;
+gap:60px;
+}
+
+.left{
+flex:1;
+}
+
+.left h3{
+font-size:22px;
+color:#9aa8ff;
+}
+
+.left h1{
+font-size:65px;
+margin:10px 0;
+line-height:1.1;
+background:linear-gradient(90deg,#4f7cff,#8b5cf6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+.left h2{
+font-size:30px;
+margin-bottom:20px;
+}
+
+.left p{
+color:#cdd7ef;
+line-height:1.8;
+max-width:650px;
+}
+
+.buttons{
+margin-top:35px;
+display:flex;
+gap:20px;
+}
+
+.btn{
+padding:14px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:.3s;
+}
+
+.btn-primary{
+background:linear-gradient(90deg,#4f7cff,#8b5cf6);
+color:white;
+}
+
+.btn-outline{
+border:2px solid #4f7cff;
+color:white;
+}
+
+.btn:hover{
+transform:translateY(-4px);
+}
+
+.right{
+flex:1;
+display:flex;
+justify-content:center;
+}
+
+.terminal{
+width:430px;
+background:#111827;
+border-radius:18px;
+overflow:hidden;
+box-shadow:0 0 35px rgba(79,124,255,.35);
+}
+
+.terminal-header{
+background:#1e293b;
+padding:15px;
+display:flex;
+gap:8px;
+}
+
+.dot{
+width:12px;
+height:12px;
+border-radius:50%;
+}
+
+.red{background:#ff5f56;}
+.yellow{background:#ffbd2e;}
+.green{background:#27c93f;}
+
+.terminal-body{
+padding:30px;
+font-family:monospace;
+font-size:15px;
+line-height:1.8;
+}
+
+.command{
+color:#4f7cff;
+}
+
+.value{
+color:#ffffff;
+}
+
+.status{
+margin-top:20px;
+display:inline-block;
+padding:8px 18px;
+background:#123456;
+border-radius:25px;
+color:#6ee7b7;
+}
+
+section{
+padding:90px 8%;
+}
+
+.title{
+font-size:42px;
+margin-bottom:40px;
+text-align:center;
+background:linear-gradient(90deg,#4f7cff,#8b5cf6);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+@media(max-width:900px){
+
+.hero{
+flex-direction:column;
+text-align:center;
+}
+
+.left h1{
+font-size:48px;
+}
+
+nav{
+flex-direction:column;
+gap:20px;
+}
+
+nav ul{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.terminal{
+width:100%;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">
+Vishwanath T H
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#goals">Goals</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+<section class="hero" id="home">
+
+<div class="left">
+
+<h3>Hello, I'm</h3>
+
+<h1>Vishwanath T H</h1>
+
+<h2>CSE Student | Programmer | Problem Solver</h2>
+
+<p>
+
+I am a second-year B.Tech Computer Science and Engineering student at REVA University. I enjoy programming, software development, problem-solving, and continuously learning new technologies through coursework, coding practice, and practical projects.
+
+</p>
+
+<div class="buttons">
+
+<a href="#projects" class="btn btn-primary">View Project</a>
+
+<a href="#contact" class="btn btn-outline">Contact Me</a>
+
+</div>
+
+</div>
+
+<div class="right">
+
+<div class="terminal">
+
+<div class="terminal-header">
+
+<div class="dot red"></div>
+<div class="dot yellow"></div>
+<div class="dot green"></div>
+
+</div>
+
+<div class="terminal-body">
+
+<span class="command">$ whoami</span><br>
+<span class="value">Vishwanath T H</span>
+
+<br><br>
+
+<span class="command">$ education</span><br>
+<span class="value">
+B.Tech – Computer Science and Engineering<br>
+REVA University<br>
+2nd Year | 3rd Semester | Section F
+</span>
+
+<br><br>
+
+<span class="command">$ current_learning</span><br>
+
+<span class="value">
+• Object-Oriented Programming using Java<br>
+• Data Structures and Algorithms using C<br>
+• Database Management Systems using SQL
+</span>
+
+<br><br>
+
+<span class="command">$ technical_skills</span><br>
+
+<span class="value">
+C • Java • HTML • CSS • JavaScript<br>
+MySQL • SQL • Git • GitHub • VS Code
+</span>
+
+<br>
+
+<div class="status">
+● Continuously Learning
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- About Section starts here -->
